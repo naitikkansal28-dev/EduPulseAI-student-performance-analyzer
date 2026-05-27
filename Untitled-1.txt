@@ -1,0 +1,3 @@
+# 
+
+[{"id":1,"name":"John Doe","attendance":85.0,"midsem1":22.0,"midsem2":20.0,"internal":35.0,"cgpa":8.5,"marks":[{"id":1,"subject":1,"subject_name":"Mathematics","marks_obtained":35.0}]}]
